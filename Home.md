@@ -111,6 +111,7 @@ XLD.getInstance(
 ```
 
 <details><summary><b>Java Sample</b></summary>
+
 ```java
  XLD.getInstance(
                 Constants.KEY,
