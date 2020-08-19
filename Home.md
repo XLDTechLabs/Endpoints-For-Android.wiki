@@ -135,3 +135,5 @@ XLD.getInstance(
 });
 ```
 </details><br>
+
+## Get wallet balance
