@@ -136,4 +136,5 @@ XLD.getInstance(
 ```
 </details><br>
 
-## Get wallet balance
+## Get Coins Conversion
+> 
