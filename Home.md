@@ -105,8 +105,32 @@ XLD.getInstance(
         }
 
        override fun success(key: String) {
-                // please save this key somewhere
-                
-            }
+                // please save this key somewhere      
+        }
 })
 ```
+
+<details><summary><b>Java Sample</b></summary>
+```java
+ XLD.getInstance(
+                Constants.KEY,
+                Constants.SECRET,
+                true /*development mode*/
+        ).start(uniqueId, Constants.SUPER_SPIN_APP_ID, new OnXLDStartListener() {
+            @Override
+            public void loading(boolean isLoading) {
+                // loading, you can handle this on your own
+            }
+
+            @Override
+            public void error(@org.jetbrains.annotations.Nullable String error) {
+                // handle error response
+            }
+
+            @Override
+            public void success(@NotNull String key) {
+                // save the key somewhere
+            }
+});
+```
+</details><br>
