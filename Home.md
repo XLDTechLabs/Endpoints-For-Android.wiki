@@ -78,14 +78,35 @@ This is a constant response when user has no storage permission, xload app is no
 
 
 ## Get User Key
->  XLD.getInstance(param_key, param_secret).start(param_user_device_id, param_app_package_name, param_response_listener)
+>  XLD.getInstance(param_key, param_secret, param_is_development).start(param_user_device_id, param_app_package_name, param_response_listener)
 
 Get the `UserKey` to _get your wallet balance_, _check account status_ and _link wallet_, for code reference: [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L34-L52) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L70-L90)
 
 **Params:**
 
 1. param_key and param_secret - You can get this access key and secret to **XLoad Partner Dashboard**, kindly contact <email or link> to get the access keys
-2. param_user_device_id - User device id is that ID that you get from previous step above
-3. param_app_package_name - Is your app package name (ex: com.company.androi )
-4. param_response_listener - The callback listener 
+2. param_is_development - default is **true**, don't forgot to turn this value to **false** when you release your app to google play 
+3. param_user_device_id - User device id is that ID that you get from previous step above
+4. param_app_package_name - Is your app package name (ex: com.company.androi )
+5. param_response_listener - The callback listener 
 
+```kotlin
+XLD.getInstance(
+            key = Constants.KEY,
+            secret = Constants.SECRET,
+            isDevelopment = true, /** true by default, make sure to change this to false on production build */   
+).start(userDeviceId, Constants.SUPER_SPIN_APP_ID, object: OnXLDStartListener {
+        override fun loading(isLoading: Boolean) {
+                // handle loading, you can ignore this if you want
+        }
+
+        override fun error(error: String?) {
+                // handle error response
+        }
+
+       override fun success(key: String) {
+                // please save this key somewhere
+                
+            }
+})
+```
