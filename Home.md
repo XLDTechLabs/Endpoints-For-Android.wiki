@@ -69,11 +69,23 @@ XLD.getInstance().init(this, new OnXLDConnectionListener() {
 ```
 </details><br>
 
-## XLDError 
+## XLD Error 
 This is a constant response when user has no storage permission, xload app is not install or user not login to xload app, for integration details kindly look for [kotlin sample](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/LoginActivity.kt#L101-L114) or [java sample](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/LoginActivity.java#L116-L124)
 1. XLDError.NoReadPermission -> user has no storage permission
 2. XLDError.XLoadNotInstall  -> user has no XLoad app
 3. XLDError.XLoadAppNotLogin -> user has Xload app but not login
 4. XLDError.UnknownError     -> handle unknown error like no internet connection or no response from our backend
-```
+
+
+## Get User Key
+>  XLD.getInstance(param_key, param_secret).start(param_user_device_id, param_app_package_name, param_response_listener)
+
+Get the `UserKey` to _get your wallet balance_, _check account status_ and _link wallet_, for code reference: [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L34-L52) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L70-L90)
+
+**Params:**
+
+1. param_key and param_secret - You can get this access key and secret to **XLoad Partner Dashboard**, kindly contact <email or link> to get the access keys
+2. param_user_device_id - User device id is that ID that you get from previous step above
+3. param_app_package_name - Is your app package name (ex: com.company.androi )
+4. param_response_listener - The callback listener 
 
