@@ -202,7 +202,133 @@ Get User wallet status, for code reference [kotlin](https://github.com/XLDTechLa
 
 Wallet Status
 
-1. 
+1. userId - Your user id
+2. partnerUserId - Your partner user id
+3. linked - Determine is your wallet is already linked
 
+```kotlin
+ XLD.getInstance(
+            Constants.KEY, 
+            Constants.SECRET
+      ).getWalletStatus(xldUserId, object : OnXLDListener<WalletStatus> {
+                        override fun loading(isLoading: Boolean) {
+                           // ...
+                        }
+
+                        override fun error(error: String?) {
+                           // ...
+                        }
+
+                        override fun success(result: WalletStatus?) {
+                            // check if wallet is linked
+                        }
+
+                    }
+                )
+```
+
+<details><summary><b>Java Sample</b></summary>
+
+```java
+XLD.getInstance(
+             Constants.KEY, 
+             Constants.SECRET, 
+             true /*development mode*/
+                  ).getWalletStatus(userKey,
+                        new OnXLDListener<WalletStatus>() {
+                            @Override
+                            public void loading(boolean isLoading) {
+                                // ...
+                            }
+
+                            @Override
+                            public void error(@org.jetbrains.annotations.Nullable String error) {
+                                // handle error
+                            }
+
+                            @Override
+                            public void success(@org.jetbrains.annotations.Nullable WalletStatus result) {
+                                // handle wallet status
+                            }
+                        }
+                );
+```
+</details><br>
+
+## Linked wallet
+> XLD.getInstance(Constants.KEY, Constants.SECRET, true /*development mode*/).linkWallet(param_user_key, param_wallet_address, param_otp, param_partnerId, param_response_listener)
+
+Link wallet, code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L152-L174) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L184-L211)
+
+**Params**
+
+1. param_user_key - The user key from previous step above
+2. param_wallet_address - Your wallet address
+3. param_otp - Your one time password
+4. param_partner_id - Your partner id
+5. param_response_listener - Return LinkedWallet object
+
+**LinkedWallet**
+1. xldUserId - The user id pass
+2. xldWalletAddress - The wallet address pass
+3. xldOtp - The otp pass
+4. partnerUserId - The partner user id pass
+5. linked - New wallet status
+
+```kotlin
+XLD.getInstance(Constants.KEY, Constants.SECRET).linkWallet(
+                    xldUserId = xldUserId,
+                    xldWalletAddress = walletAddress,
+                    xldOtp = otp,
+                    partnerUserId = partnerId,
+                    listener = object : OnXLDListener<LinkedWallet> {
+                        override fun loading(isLoading: Boolean) {
+                            // ...
+                        }
+
+                        override fun error(error: String?) {
+                           // handle error response
+                        }
+
+                        override fun success(result: LinkedWallet?) {
+                            // wallet new status
+                        }
+
+                    }
+                )
+
+```
+
+<details><summary><b>Java Sample</b></summary>
+
+```java
+XLD.getInstance(
+                    Constants.KEY,
+                    Constants.SECRET,
+                    true /*development mode*/
+            ).linkWallet(
+                    userKey,
+                    walletAddress,
+                    otp,
+                    partnerId,
+                    new OnXLDListener<LinkedWallet>() {
+                        @Override
+                        public void loading(boolean isLoading) {
+                            // ...
+                        }
+
+                        @Override
+                        public void error(@org.jetbrains.annotations.Nullable String error) {
+                            // handle error
+                        }
+
+                        @Override
+                        public void success(@org.jetbrains.annotations.Nullable LinkedWallet result) {
+                            // handle new wallet status
+                        }
+                    }
+            );
+```
+</details><br>
 
 
