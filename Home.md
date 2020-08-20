@@ -266,7 +266,7 @@ Link wallet, code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-Fo
 2. param_wallet_address - Your wallet address
 3. param_otp - Your one time password
 4. param_partner_id - Your partner id
-5. param_response_listener - Return LinkedWallet object
+5. param_response_listener - Return **LinkedWallet** object
 
 **LinkedWallet**
 1. xldUserId - The user id pass
