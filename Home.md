@@ -137,4 +137,54 @@ XLD.getInstance(
 </details><br>
 
 ## Get Coins Conversion
-> 
+> XLD.getInstance(param_key, param_secret, isDevelopment).getConversion(param_app_package_name, param_listener)
+
+Get coins conversion to XLD
+
+```kotlin
+ XLD.getInstance(
+                Constants.KEY,
+                Constants.SECRET,
+                true
+            ).getConversion(Constants.SUPER_SPIN_APP_ID, object : OnXLDListener<Double> {
+                override fun loading(isLoading: Boolean) {
+                    // handle loading (optional
+                }
+
+                override fun error(error: String?) {
+                    // handle error response
+                }
+
+                override fun success(result: Double?) {
+                    // show conversion
+                }
+
+            })
+ 
+```
+
+<details><summary><b>Java Sample</b></summary>
+
+```java
+XLD.getInstance(
+                Constants.KEY,
+                Constants.SECRET,
+                true
+       ).getConversion(Constants.SUPER_SPIN_APP_ID, new OnXLDListener<Double>() {
+             @Override
+             public void loading(boolean isLoading) {
+                   // handle loading (optional)
+             }
+
+             @Override
+             public void error(@org.jetbrains.annotations.Nullable String error) {
+                    // handle error response
+             }
+
+              @Override
+              public void success(@org.jetbrains.annotations.Nullable Double result) {
+                    // show conversion
+              }
+        });
+```
+</details><br>
