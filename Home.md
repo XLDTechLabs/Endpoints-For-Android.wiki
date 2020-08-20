@@ -137,9 +137,9 @@ XLD.getInstance(
 </details><br>
 
 ## Get Coins Conversion
-> XLD.getInstance(param_key, param_secret, isDevelopment).getConversion(param_app_package_name, param_listener)
+> XLD.getInstance(param_key, param_secret, isDevelopment).getConversion(param_app_package_name, param_response_listener)
 
-Get coins conversion to XLD
+Get coins conversion to XLD, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L71-L90) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L106-L127)
 
 ```kotlin
  XLD.getInstance(
@@ -156,7 +156,7 @@ Get coins conversion to XLD
                 }
 
                 override fun success(result: Double?) {
-                    // show conversion
+                    // show coin conversion to XLD
                 }
 
             })
@@ -183,8 +183,26 @@ XLD.getInstance(
 
               @Override
               public void success(@org.jetbrains.annotations.Nullable Double result) {
-                    // show conversion
+                    // show coin conversion to XLD
               }
         });
 ```
 </details><br>
+
+## Get wallet status
+>  XLD.getInstance(param_key, param_secret, param_is_development).getWalletStatus(param_user_key, param_response_listener)
+
+Get User wallet status, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L97-L118) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L34-L161)
+
+**Params**
+
+1. param_user_key is the success response from **Get User Key** above
+
+**Response**
+
+Wallet Status
+
+1. 
+
+
+
