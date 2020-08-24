@@ -17,7 +17,7 @@ And add the library to your module **build.gradle**:
 
 ```gradle
 dependencies {
-    implementation 'com.github.endpointforandroid:version'
+    implementation 'com.github.XLDTechLabs:Endpoints-For-Android:1.0.0'
 }
 ```  
 
@@ -40,7 +40,7 @@ Please make sure that you asked **storage** permission to user kindly refer to [
 
 [code sample](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/LoginActivity.kt#L77-L87)
 ```kotlin
-XLD.getInstance().init(this, object: OnXLDConnectionListener {
+XLD.getInstance(true/* isDevelopment */).init(this, object: OnXLDConnectionListener {
        override fun onConnectionError(error: XLDError) {
             // handle error
        }
@@ -55,7 +55,7 @@ XLD.getInstance().init(this, object: OnXLDConnectionListener {
 <details><summary><b>Java Sample</b></summary>
 
 ```java
-XLD.getInstance().init(this, new OnXLDConnectionListener() {
+XLD.getInstance(true /* isDevelopment */).init(this, new OnXLDConnectionListener() {
        @Override
        public void onConnectionError(@NotNull XLDError error) {
             // handle error
