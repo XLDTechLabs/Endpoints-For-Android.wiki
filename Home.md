@@ -4,10 +4,12 @@
 ## How to include
 
 ```gradle
-repositories {
-    maven {
-        url "https://jitpack.io"
-    }
+allprojects {
+     repositories {
+         maven {
+             url "https://jitpack.io"
+         }
+     }
 }
 ```
 
