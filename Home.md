@@ -27,7 +27,6 @@ Don't forget to add permission to your **manifest file**
 ```
 <manifest
  ...>
-       <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
        <uses-permission android:name="android.permission.INTERNET" />
 
        <application
@@ -169,10 +168,10 @@ XLD.getInstance(
 ```
 </details><br>
 
-## Get wallet status
->  XLD.getInstance(param_key, param_secret, param_is_development).getWalletStatus(xldUserId, param_response_listener)
+## Get wallet information
+>  XLD.getInstance(param_key, param_secret, param_is_development).getWallet(xldUserId, param_response_listener)
 
-Get User wallet status, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L125-L159) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L59-L197)
+Get wallet information, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L125-L159) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L59-L197)
 
 **Params**
 
