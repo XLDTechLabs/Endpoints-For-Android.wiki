@@ -51,10 +51,10 @@ Link wallet, code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-Fo
 5. `listener` - The callback listener
 
 **LinkedWallet**
-1. appId - The app id pass
-2. otp- The otp pass
-3. partnerUserId - The partner user id pass
-4. linked - New wallet status
+1. `appId` - The app id pass
+2. `otp`- The otp pass
+3. `partnerUserId` - The partner user id pass
+4. `linked` - New wallet status
 5. `xldUserId` - This id is required to check wallet status
 
 ```kotlin
