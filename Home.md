@@ -172,7 +172,7 @@ XLD.getInstance(
 ## Get wallet status
 >  XLD.getInstance(param_key, param_secret, param_is_development).getWalletStatus(xldUserId, param_response_listener)
 
-Get User wallet status, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L125-L159) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.0.0/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L59-L197)
+Get User wallet status, for code reference [kotlin](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/HomeActivity.kt#L125-L159) [java](https://github.com/XLDTechLabs/Endpoints-For-Android/blob/1.1.2/sample/src/main/java/com/xload/endpointsample/java/HomeActivity.java#L59-L197)
 
 **Params**
 
