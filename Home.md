@@ -19,7 +19,7 @@ And add the library to your module **build.gradle**:
 
 ```gradle
 dependencies {
-    implementation 'com.github.XLDTechLabs:Endpoints-For-Android:1.1.0'
+    implementation 'com.github.XLDTechLabs:Endpoints-For-Android:1.1.2'
 }
 ```  
 
