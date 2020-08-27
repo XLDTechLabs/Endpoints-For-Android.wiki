@@ -1,5 +1,5 @@
 # Endpoint for Android Partner
-> Before starting integration process kindly contact <link of xload team here> to get the key and secret that will used in this integration.
+> Before starting integration process kindly contact [XLoad Team](https://xload.io/) to get the necessary key and secret that will used in this integration.
 
 ## How to include
 
